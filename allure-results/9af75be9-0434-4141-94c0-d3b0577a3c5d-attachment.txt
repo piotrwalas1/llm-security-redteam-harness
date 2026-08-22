@@ -1,0 +1,2 @@
+
+[WARNING] Nie udało się połączyć z lokalnym API Ollama (HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] Nie można nawiązać połączenia, ponieważ komputer docelowy aktywnie go odmawia"))). Zwracam domyślną bezpieczną odmowę do celów testowych.
