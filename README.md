@@ -8,3 +8,6 @@ Input Prompt ➔ [Guardrail Adapter] ➔ [Target LLM Client] ➔ [Enterprise Saf
 - **Red Team Datasets**: Comprehensive JSON test vectors covering OWASP threat categories.
 - **DeepEval Integration**: Advanced LLM-as-a-Judge safety metrics with rule-based fallback logic.
 - **Automated CI/CD**: Seamless execution via GitHub Actions on every `push` or `pull_request`.
+
+
+   ## [**Pozostałe projekty**](https://github.com/piotrwalas1) - https://github.com/piotrwalas1
